@@ -47,32 +47,6 @@ I'm a backend software engineer in Alexandria, Egypt, building production system
 
 ### 🛠️ Tech stack
 
-**Backend**
-<br/>
-<img src="https://img.shields.io/badge/Node.js-0F3A5C?style=flat-square" />
-<img src="https://img.shields.io/badge/TypeScript-0F3A5C?style=flat-square" />
-<img src="https://img.shields.io/badge/NestJS-0F3A5C?style=flat-square" />
-<img src="https://img.shields.io/badge/Express.js-0F3A5C?style=flat-square" />
-<img src="https://img.shields.io/badge/GraphQL-0F3A5C?style=flat-square" />
-<img src="https://img.shields.io/badge/REST-0F3A5C?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-0F3A5C?style=flat-square" />
-
-**Data and messaging**
-<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-1F6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/MongoDB-1F6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/Redis-1F6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/RabbitMQ-1F6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/BullMQ-1F6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/TypeORM-1F6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/Mongoose-1F6FB5?style=flat-square" />
-
-**DevOps and tools**
-<br/>
-<img src="https://img.shields.io/badge/Docker-3A7BC8?style=flat-square" />
-<img src="https://img.shields.io/badge/Kubernetes-3A7BC8?style=flat-square" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-3A7BC8?style=flat-square" />
-<img src="https://img.shields.io/badge/Nx-3A7BC8?style=flat-square" />
-<img src="https://img.shields.io/badge/AWS%20S3-3A7BC8?style=flat-square" />
-<img src="https://img.shields.io/badge/Next.js-3A7BC8?style=flat-square" />
-<img src="https://img.shields.io/badge/React-3A7BC8?style=flat-square" />
+<p align="center">
+  <img src="./stack.svg" alt="Tech stack: Node.js, TypeScript, NestJS, Express, GraphQL, Rust, PostgreSQL, MongoDB, Redis, RabbitMQ, TypeORM, Mongoose, Docker, Kubernetes, GitHub Actions, AWS, Next.js, React, Git" width="100%" />
+</p>
