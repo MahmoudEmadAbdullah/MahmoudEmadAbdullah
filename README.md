@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="./banner.jpg" alt="Mahmoud Emad, Backend Software Engineer" width="100%" />
+  <img src="./WhatsApp%20Image%202026-12-30%20at%204.27.48%20PM.jpeg" alt="Mahmoud Emad, Backend Software Engineer" width="100%" />
 </p>
 
 <!-- Typing animation -->
@@ -76,17 +76,3 @@ I'm a backend software engineer in Alexandria, Egypt, building production system
 <img src="https://img.shields.io/badge/AWS%20S3-3A7BC8?style=flat-square" />
 <img src="https://img.shields.io/badge/Next.js-3A7BC8?style=flat-square" />
 <img src="https://img.shields.io/badge/React-3A7BC8?style=flat-square" />
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MahmoudEmadAbdullah&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=1F6FB5&icon_color=1F6FB5&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=MahmoudEmadAbdullah&layout=compact&hide_border=true&bg_color=0d1117&title_color=1F6FB5&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<!-- Footer banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FB5,100:0F3A5C&height=110&section=footer" alt="" />
-</p>
