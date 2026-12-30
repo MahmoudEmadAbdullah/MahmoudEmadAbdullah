@@ -27,7 +27,7 @@ I'm a backend software engineer in Alexandria, Egypt, building production system
 - ⚡ Migrated about half of a production e-commerce platform's modules from NestJS to **Rust**
 - 🤖 Built an AI assistant that executes actions inside a live platform, within each user's permissions
 - 🏥 Primary developer of a healthcare backend with 300+ REST endpoints, payments, and real-time notifications
-- 🌍 Open to new backend opportunities, on-site in Alexandria or remote
+- 🌍 Open to new backend opportunities, on-site or remote
 
 ---
 
