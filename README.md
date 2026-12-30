@@ -1,20 +1,92 @@
-<h1 align="center">Hi, I'm Mahmoud Emad</h1>
-<h3 align="center">Node.js Backend Developer | Specialized in Building Performant and Maintainable APIs</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mahmoudemadabdullah&label=Profile%20views&color=0e75b6&style=flat" alt="mahmoudemadabdullah" /> </p>
-
-- 🔭 I’m currently working on **Qumra for Digital Solutions**
-
-- 📫 How to reach me **mahmoudemadcule2025@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mahmoud-emad-8979311b4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahmoud-emad-8979311b4" height="30" width="40" /></a>
+<!-- Header banner -->
+<p align="center">
+  <img src="./banner.jpg" alt="Mahmoud Emad, Backend Software Engineer" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> </p>
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://github.com/MahmoudEmadAbdullah">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1F6FB5&center=true&vCenter=true&width=620&lines=Node.js+%C2%B7+NestJS+%C2%B7+TypeScript;Payments%2C+multi-tenant+SaaS+%26+fintech;Shipping+reliable+backends+to+production" alt="Typing SVG" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahmoudemadabdullah&show_icons=true&locale=en&layout=compact" alt="mahmoudemadabdullah" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoudemad10"><img src="https://img.shields.io/badge/LinkedIn-Mahmoud%20Emad-1F6FB5?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:mahmoudemadcule2025@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0F3A5C?style=for-the-badge" alt="Email" /></a>
+  <a href="https://wa.me/201030919015"><img src="https://img.shields.io/badge/WhatsApp-Message%20me-2E7D32?style=for-the-badge" alt="WhatsApp" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mahmoudemadabdullah&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mahmoudemadabdullah&show_icons=true&locale=en" alt="mahmoudemadabdullah" /></p>
+---
+
+### 👋 About me
+
+I'm a backend software engineer in Alexandria, Egypt, building production systems for banks, e-commerce, and healthcare with **Node.js, TypeScript, and NestJS**.
+
+- 💼 Currently at **Wexcute**, working on the shared NestJS core of a multi-bank payment platform
+- ⚡ Migrated about half of a production e-commerce platform's modules from NestJS to **Rust**
+- 🤖 Built an AI assistant that executes actions inside a live platform, within each user's permissions
+- 🏥 Primary developer of a healthcare backend with 300+ REST endpoints, payments, and real-time notifications
+- 🌍 Open to new backend opportunities, on-site in Alexandria or remote
+
+---
+
+### 🚀 Featured project
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/MahmoudEmadAbdullah/academyos"><b>AcademyOS</b></a><br/>
+      A full-stack, multi-tenant SaaS for online academies, built solo: a NestJS GraphQL backend with 32 domains and four Next.js apps in an Nx monorepo.
+      Includes a drag-and-drop theme builder with live preview, encrypted HLS video streaming, RabbitMQ workers, and an AI assistant with typed tools.
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech stack
+
+**Backend**
+<br/>
+<img src="https://img.shields.io/badge/Node.js-0F3A5C?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-0F3A5C?style=flat-square" />
+<img src="https://img.shields.io/badge/NestJS-0F3A5C?style=flat-square" />
+<img src="https://img.shields.io/badge/Express.js-0F3A5C?style=flat-square" />
+<img src="https://img.shields.io/badge/GraphQL-0F3A5C?style=flat-square" />
+<img src="https://img.shields.io/badge/REST-0F3A5C?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-0F3A5C?style=flat-square" />
+
+**Data and messaging**
+<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-1F6FB5?style=flat-square" />
+<img src="https://img.shields.io/badge/MongoDB-1F6FB5?style=flat-square" />
+<img src="https://img.shields.io/badge/Redis-1F6FB5?style=flat-square" />
+<img src="https://img.shields.io/badge/RabbitMQ-1F6FB5?style=flat-square" />
+<img src="https://img.shields.io/badge/BullMQ-1F6FB5?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeORM-1F6FB5?style=flat-square" />
+<img src="https://img.shields.io/badge/Mongoose-1F6FB5?style=flat-square" />
+
+**DevOps and tools**
+<br/>
+<img src="https://img.shields.io/badge/Docker-3A7BC8?style=flat-square" />
+<img src="https://img.shields.io/badge/Kubernetes-3A7BC8?style=flat-square" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-3A7BC8?style=flat-square" />
+<img src="https://img.shields.io/badge/Nx-3A7BC8?style=flat-square" />
+<img src="https://img.shields.io/badge/AWS%20S3-3A7BC8?style=flat-square" />
+<img src="https://img.shields.io/badge/Next.js-3A7BC8?style=flat-square" />
+<img src="https://img.shields.io/badge/React-3A7BC8?style=flat-square" />
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MahmoudEmadAbdullah&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=1F6FB5&icon_color=1F6FB5&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=MahmoudEmadAbdullah&layout=compact&hide_border=true&bg_color=0d1117&title_color=1F6FB5&text_color=c9d1d9" alt="Top languages" />
+</p>
+
+<!-- Footer banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FB5,100:0F3A5C&height=110&section=footer" alt="" />
+</p>
